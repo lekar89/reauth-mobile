@@ -2,7 +2,6 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:camera/camera.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
@@ -18,9 +17,7 @@ void main() {
   const configuredUrl = String.fromEnvironment('API_BASE_URL');
   final baseUrl = configuredUrl.isNotEmpty
       ? configuredUrl
-      : defaultTargetPlatform == TargetPlatform.android
-      ? 'http://10.0.2.2:8000'
-      : 'http://127.0.0.1:8000';
+      : 'https://full.89.47.162.20.sslip.io';
   runApp(
     BlocProvider(
       create: (_) => VerificationCubit(
