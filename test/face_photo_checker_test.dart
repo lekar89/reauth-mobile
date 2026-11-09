@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:reauth_mobile/verification/face_photo_checker.dart';
+import 'package:reauth_mobile/handlers/face_photo_checker.dart';
 
 void main() {
   test('both eyes must meet the selected threshold', () {

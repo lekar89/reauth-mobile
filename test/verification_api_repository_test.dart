@@ -4,7 +4,8 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:reauth_mobile/data/verification_api_repository.dart';
+import 'package:reauth_mobile/model/verification_models.dart';
+import 'package:reauth_mobile/repository/verification_api_repository.dart';
 
 void main() {
   test('enrollment, claim and liveness use the backend contract', () async {

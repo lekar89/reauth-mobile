@@ -1,6 +1,6 @@
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
-import 'verification_api_repository.dart';
+import '../model/verification_models.dart';
 
 /// Keeps the mobile bearer out of ordinary preferences and UI state.
 class DeviceCredentialsStore {

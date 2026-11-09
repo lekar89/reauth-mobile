@@ -1,6 +1,6 @@
 # ReAuth Mobile
 
-Окремий Flutter-репозиторій мобільної частини дипломного прототипу. Застосунок працює з наявним `../backend` і корпоративним демосайтом. Стан екранів веде один `VerificationCubit`; усі HTTP-маршрути й JSON зібрані в `lib/data/verification_api_repository.dart`.
+Окремий Flutter-репозиторій мобільної частини дипломного прототипу. Застосунок працює з наявним `../backend` і корпоративним демосайтом. Структура `lib/` наслідує організацію `mobile-e-groshi`: точка входу й конфігурація застосунку відокремлені від екранів, а код функції перевірки зібраний у `ui/screens/verification/` з власними `cubit/` і `widgets/`. Усі HTTP-маршрути й JSON зібрані в `repository/verification_api_repository.dart`.
 
 ## Що робить застосунок
 
@@ -16,11 +16,15 @@
 
 | Файл | Роль |
 | --- | --- |
-| `lib/main.dart` | Екрани прив’язки, QR, камери та завершення. |
-| `lib/verification/verification_cubit.dart` | Послідовність кроків, помилки, повтори й очищення тимчасових фото. |
-| `lib/verification/face_photo_checker.dart` | Локальна перевірка одного обличчя та стану очей. |
-| `lib/data/verification_api_repository.dart` | Запити до мобільного API бекенду й multipart-завантаження. |
-| `lib/data/device_credentials_store.dart` | Зберігання токена пристрою через Keychain/Android secure storage. |
+| `lib/main.dart`, `lib/app.dart` | Ініціалізація залежностей та конфігурація `MaterialApp`. |
+| `lib/ui/screens/verification/verification_screen.dart` | Перемикання між кроками перевірки. |
+| `lib/ui/screens/verification/widgets/` | Екрани прив’язки, QR, камери та завершення. |
+| `lib/ui/screens/verification/cubit/` | Стан, послідовність кроків, помилки, повтори й очищення тимчасових фото. |
+| `lib/ui/widgets/verification_widgets.dart` | Спільні елементи інтерфейсу. |
+| `lib/handlers/face_photo_checker.dart` | Локальна перевірка одного обличчя та стану очей. |
+| `lib/model/verification_models.dart` | Моделі запитів і відповідей та помилки API. |
+| `lib/repository/verification_api_repository.dart` | Запити до мобільного API бекенду й multipart-завантаження. |
+| `lib/repository/device_credentials_store.dart` | Зберігання токена пристрою через Keychain/Android secure storage. |
 
 ## Підключення до демостенда на VPS
 

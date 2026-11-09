@@ -6,38 +6,11 @@ import 'dart:math';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../data/device_credentials_store.dart';
-import '../data/verification_api_repository.dart';
-import 'face_photo_checker.dart';
-
-enum FlowStep {
-  loading,
-  enrollment,
-  scanner,
-  eyesOpen,
-  eyesClosed,
-  facePhoto,
-  livenessPending,
-  actionPhoto,
-  evidencePending,
-  finished,
-}
-
-class VerificationState {
-  const VerificationState({
-    required this.step,
-    this.busy = false,
-    this.message,
-    this.challenge,
-    this.rejectedPhotos = 0,
-  });
-
-  final FlowStep step;
-  final bool busy;
-  final String? message;
-  final ClaimedChallenge? challenge;
-  final int rejectedPhotos;
-}
+import '../../../../handlers/face_photo_checker.dart';
+import '../../../../model/verification_models.dart';
+import '../../../../repository/device_credentials_store.dart';
+import '../../../../repository/verification_api_repository.dart';
+import 'verification_state.dart';
 
 /// Controls the screen flow. HTTP and token storage stay in separate classes.
 class VerificationCubit extends Cubit<VerificationState> {
