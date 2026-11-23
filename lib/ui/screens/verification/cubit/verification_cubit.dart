@@ -293,6 +293,7 @@ class VerificationCubit extends Cubit<VerificationState> {
     'request_expired' => 'Час перевірки минув. Створіть новий QR-код на сайті.',
     'request_already_claimed' => 'Цей QR-код уже використано.',
     'request_not_found' => 'QR-код не належить цьому пристрою або недоступний.',
+    'evidence_processing' => 'Фото ще обробляються. Спробуйте повторити за мить.',
     'invalid_credentials' => 'Прив’язка пристрою більше не чинна.',
     'enrollment_not_found' => 'Код прив’язки не знайдено.',
     'enrollment_used' => 'Код прив’язки вже використано.',
