@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 108 108">
+  <title>ReAuth</title>
+  <rect width="108" height="108" rx="0" fill="#1D6357"/>
+  <g transform="translate(54 54) scale(1.15) translate(-54 -54)">
+    <path d="M54 25 L77 34 V53 C77 66 68 76 54 83 C40 76 31 66 31 53 V34 Z" fill="none" stroke="#9BE5C9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M44 39 H54 C60.7 39 65 42.7 65 48.5 C65 52.6 62.8 55.6 59 57 L65.5 67 H57.7 L51.8 58 H51 V67 H44 Z M51 45 V51.8 H54 C56.9 51.8 58.2 50.6 58.2 48.5 C58.2 46.2 56.9 45 54 45 Z" fill="#F5FFF9" fill-rule="evenodd"/>
+  </g>
+</svg>
