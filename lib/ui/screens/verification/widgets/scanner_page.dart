@@ -17,14 +17,7 @@ class ScannerPage extends StatefulWidget {
 }
 
 class _ScannerPageState extends State<ScannerPage> {
-  final manualCode = TextEditingController();
   bool handling = false;
-
-  @override
-  void dispose() {
-    manualCode.dispose();
-    super.dispose();
-  }
 
   Future<void> claim(String code) async {
     if (handling || widget.state.busy) return;
@@ -94,22 +87,6 @@ class _ScannerPageState extends State<ScannerPage> {
         ),
       ),
       const SizedBox(height: 16),
-      TextField(
-        controller: manualCode,
-        autocorrect: false,
-        enableSuggestions: false,
-        decoration: const InputDecoration(
-          labelText: 'Або вставте вміст QR для тесту',
-          border: OutlineInputBorder(),
-        ),
-      ),
-      const SizedBox(height: 10),
-      OutlinedButton(
-        onPressed: handling || widget.state.busy
-            ? null
-            : () => claim(manualCode.text),
-        child: const Text('Перевірити код'),
-      ),
       if (widget.state.message != null) ErrorText(widget.state.message!),
     ],
   );
